@@ -19,8 +19,3 @@ This utility breaks through this deception by employing a divergent scanning str
 
 ## 📥 Operational Layout & Deployment
 
-### Execution
-Run the forensic scanner with elevated administrative credentials to grant permission to target system-wide process rings:
-
-```bash
-sudo python3 hunter.py
